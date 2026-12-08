@@ -1,0 +1,361 @@
+nation,slot,role,captain,current_name,record_row,current_bat,current_bowl,new_name,new_bat,new_bowl,bat_changes,bowl_changes,confidence,note,player_role,tier,donor_row,donor,donor_bat,donor_bowl,in_xi
+Australia,1,WKB,,A.Gilchrist,1089,L,ROFF,A.Carey,L,ROFF,,,H,keeper,WK,2,1089,A.Gilchrist (own record),53.8,5.6,yes
+Australia,2,OBT,,S.Katich,1065,L,LWRIST,T.Head,L,ROFF,,yes,H,,BAT,1,1065,S.Katich (own record),54.8,39.4,yes
+Australia,3,BAT,C,R.Ponting,986,R,RM,S.Smith,R,RLEG,,yes,H,captain slot (made captain so the slot label fits),BAT,1,986,R.Ponting (own record),58.0,36.0,yes
+Australia,4,BAT,,D.Martyn,1013,R,RM,U.Khawaja,L,RM,yes,,H,,OPEN,2,1013,D.Martyn (own record),55.5,39.0,yes
+Australia,5,BAT,,M.Hussey,995,L,RM,J.Weatherald,L,LWRIST,,yes,M,,OPEN,2,995,M.Hussey (own record),54.9,31.8,
+Australia,6,BAT,,M.Clarke,1017,R,LORTH,M.Labuschagne,R,RLEG,,yes,H,,BAT,1,1017,M.Clarke (own record),56.3,41.6,yes
+Australia,7,ALL,,A.Symonds,982,R,ROFF,C.Green,R,RFM,,yes,H,,AR,2,982,A.Symonds (own record),52.0,45.0,yes
+Australia,8,OBW,,B.Lee,936,R,RF,M.Starc,L,LF,yes,yes,H,,PACE,1,936,B.Lee (own record),38.0,56.0,yes
+Australia,9,OBW,,J.Gillespie,1073,R,RF,J.Hazlewood,L,RFM,yes,yes,H,,PACE,1,1073,J.Gillespie (own record),36.3,55.8,yes
+Australia,10,BWL,,S.Clark,1031,R,RFM,N.Lyon,R,ROFF,,yes,H,,SPIN,1,1060,S.Warne,40.3,53.2,yes
+Australia,11,OBW,,G.McGrath,1093,R,RFM,P.Cummins,R,RF,,yes,H,captain slot; Cummins is captain (Test/ODI),PACE,1,1093,G.McGrath (own record),35.8,58.0,yes
+Australia,12,OBT,,M.Hayden,999,L,RM,J.Fraser-McGurk,R,LM,yes,yes,M,,OPEN,2,999,M.Hayden (own record),55.9,25.4,
+Australia,13,OBT,,J.Langer,1067,L,RM,B.Webster,R,RM,yes,,H,,BAT,2,1067,J.Langer (own record),55.2,12.2,
+Australia,14,OBT,,P.Jaques,923,L,LM,S.Konstas,R,RM,yes,yes,M,,OPEN,2,923,P.Jaques (own record),52.2,3.6,
+Australia,15,BAT,,B.Hodge,928,R,ROFF,J.Inglis,R,ROFF,,,H,keeper,WK,2,1079,G.Manou,41.5,7.2,
+Australia,16,ALL,,S.Watson,1058,R,RFM,M.Marsh,R,RM,,yes,H,,AR,1,1058,S.Watson (own record),48.7,52.8,yes
+Australia,17,SBW,,S.Warne,1060,R,RLEG,S.Johnson,L,LF,yes,yes,M,Spencer Johnson,PACE,2,768,A.Shahzad,38.6,46.2,
+Australia,18,BWL,,N.Bracken,958,R,LFM,S.Boland,R,RFM,,yes,H,,PACE,2,958,N.Bracken (own record),39.0,53.2,
+Australia,19,OBW,,M.Kasprowicz,985,R,RFM,N.Ellis,R,RFM,,,H,,PACE,2,985,M.Kasprowicz (own record),38.1,54.2,
+Australia,20,SBW,,S.MacGill,1070,R,RLEG,A.Zampa,R,RLEG,,,H,,SPIN,1,1070,S.MacGill (own record),36.2,49.2,
+Bangladesh,1,OBT,,Harman Sakir,914,R,RM,Towhid Hridoy,R,RLEG,,yes,H,,BAT,2,914,Harman Sakir (own record),44.8,39.0,
+Bangladesh,2,OBT,,Jased Omir,907,R,RLEG,Mominul Haque,L,LORTH,yes,yes,H,,BAT,2,907,Jased Omir (own record),47.0,22.4,yes
+Bangladesh,3,BAT,,Habib Beshir,913,R,ROFF,Tanzid Hasan,L,RLEG,yes,yes,H,,OPEN,2,913,Habib Beshir (own record),50.8,28.8,yes
+Bangladesh,4,ASP,,Alik Kapeli,899,R,RLEG,Mehidy Hasan,R,ROFF,,yes,H,ODI captain,AR,1,899,Alik Kapeli (own record),51.1,40.6,yes
+Bangladesh,5,BAT,,Raizin Saleb,903,R,ROFF,Shadman Islam,L,RM,yes,yes,H,,OPEN,2,903,Raizin Saleb (own record),51.1,35.8,yes
+Bangladesh,6,BAT,,Al Sahara,915,R,RLEG,Litton Das,R,RM,,yes,H,keeper,WK,1,649,G.Jones,49.5,2.0,yes
+Bangladesh,7,ALL,C,Khalid Mamed,918,R,RM,Najmul Shanto,L,ROFF,yes,yes,H,captain slot (Test captain),AR,2,918,Khalid Mamed (own record),37.5,42.0,yes
+Bangladesh,8,WK,,Khalid Mased,900,R,RM,Mushfiqur Rahim,R,RFM,,yes,H,keeper,WK,2,900,Khalid Mased (own record),43.8,8.2,yes
+Bangladesh,9,OBW,,Mashef Mortaz,911,R,RFM,Taskin Ahmed,L,RF,yes,yes,H,,PACE,1,911,Mashef Mortaz (own record),34.4,46.4,yes
+Bangladesh,10,SBW,,Abdul Razzik,912,R,LORTH,Rishad Hossain,R,RLEG,,yes,H,,SPIN,2,912,Abdul Razzik (own record),35.4,41.8,
+Bangladesh,11,OBW,,Tarek Aziq,905,R,RFM,Mustafizur,L,LFM,yes,yes,H,,PACE,1,905,Tarek Aziq (own record),34.2,45.2,yes
+Bangladesh,12,SBW,,M.Rafike,904,L,LORTH,Nasum Ahmed,L,LORTH,,,H,,SPIN,2,904,M.Rafike (own record),44.4,38.8,
+Bangladesh,13,ASP,,M.Asrafel,902,R,RLEG,Shamim Hossain,L,ROFF,yes,yes,M,,AR,2,902,M.Asrafel (own record),44.7,38.6,
+Bangladesh,14,OBT,,Sahirer Hosein,908,R,ROFF,Parvez Emon,L,ROFF,yes,,M,,OPEN,2,908,Sahirer Hosein (own record),40.9,8.2,
+Bangladesh,15,BWL,,Mandjura Islam,910,L,LFM,Nahid Rana,R,RF,yes,yes,H,,PACE,2,910,Mandjura Islam (own record),38.4,43.2,yes
+Bangladesh,16,BAT,,Fasal Hoisine,906,L,RFM,Mahmudul Hasan,R,ROFF,yes,yes,M,Mahmudul Hasan Joy,BAT,2,906,Fasal Hoisine (own record),40.1,38.6,
+Bangladesh,17,BWL,,Mustafa Rahmin,917,R,RFM,Khaled Ahmed,R,RFM,,,M,,PACE,2,917,Mustafa Rahmin (own record),39.6,41.8,
+Bangladesh,18,SBW,,Enamil Hake,901,L,LORTH,Taijul Islam,L,LORTH,,,H,,SPIN,2,901,Enamil Hake (own record),38.8,42.4,yes
+Bangladesh,19,OBW,,Tepash Baisha,909,R,RFM,Shoriful Islam,L,LFM,yes,yes,H,,PACE,2,909,Tepash Baisha (own record),36.5,38.8,
+Bangladesh,20,BWL,,Alenger Kaber,916,R,RFM,Hasan Mahmud,R,RFM,,,H,,PACE,2,916,Alenger Kaber (own record),23.9,38.4,
+Bermuda,1,OBT,,D.Border,58,R,ROFF,D.Stovell,R,ROFF,,,H,verified,BAT,4,58,D.Border (own record),37.6,37.6,yes
+Bermuda,2,OBT,,O.Painter,59,R,RM,D.Minors,R,RM,,,M,retired; fills unknown slot; was keeper,BAT,4,59,O.Painter (own record),35.4,24.2,
+Bermuda,3,BAT,,D.Hampton,50,L,RM,S.Smith,R,RM,yes,,L,Sinclair Smith,OPEN,4,50,D.Hampton (own record),45.8,35.0,yes
+Bermuda,4,BAT,C,A.Staid,57,R,RM,T.Fray,R,RM,,,H,captain slot; verified,BAT,4,57,A.Staid (own record),36.5,15.8,yes
+Bermuda,5,BAT,,C.Sinclair,60,R,RLEG,T.Manders,R,ROFF,,yes,L,Tre Manders,OPEN,4,60,C.Sinclair (own record),39.1,31.6,yes
+Bermuda,6,ALL,,J.Turk,51,R,RM,S.Mukuddem,R,RM,,,M,retired; fills unknown slot,AR,4,51,J.Turk (own record),38.4,38.2,
+Bermuda,7,WKB,,D.Mirrors,44,L,ROFF,A.Douglas,R,ROFF,yes,,L,Allan Douglas,WK,4,44,D.Mirrors (own record),37.6,16.0,yes
+Bermuda,8,BWL,,D.Leverkusen,47,R,LORTH,D.Rawlins,L,LORTH,yes,,M,Delray Rawlins,SPIN,4,606,J.Brown,27.5,42.4,yes
+Bermuda,9,OBW,,K.Herd,54,R,RF,D.Richardson,R,RFM,,yes,L,Dalin Richardson,PACE,4,54,K.Herd (own record),24.7,38.0,yes
+Bermuda,10,BWL,,R.Staid,48,R,RFM,D.Leverock,R,LORTH,,yes,H,retired; fills unknown slot,SPIN,4,335,D.Cummings,44.8,43.6,yes
+Bermuda,11,BWL,,J.Roberts,53,R,RFM,D.Borden,R,RFM,,,L,retired; fills unknown slot,PACE,4,53,J.Roberts (own record),20.3,30.8,
+Bermuda,12,BWL,,H.Durnbull,62,R,LORTH,K.Hurdle,R,RFM,,yes,M,retired; fills unknown slot,PACE,4,62,H.Durnbull (own record),40.9,38.8,yes
+Bermuda,13,ALL,,L.Carne,52,R,RM,K.Leverock,R,RM,,,L,Kamau Leverock,AR,4,52,L.Carne (own record),38.8,41.2,yes
+Bermuda,14,BAT,,C.Frost,55,R,RM,J.Tucker,R,RM,,,L,retired; fills unknown slot,BAT,4,55,C.Frost (own record),33.4,22.4,
+Bermuda,15,ALL,,S.Mukotem,64,R,RM,L.Cann,R,RM,,,M,retired; fills unknown slot,AR,4,64,S.Mukotem (own record),32.7,35.6,
+Bermuda,16,BAT,,I.Romen,63,R,ROFF,C.Smith,R,RLEG,,yes,L,Chare Smith,BAT,4,63,I.Romen (own record),36.7,22.0,yes
+Bermuda,17,OBT,,D.Morten,45,R,RM,I.Romaine,R,RM,,,L,retired; fills unknown slot,BAT,4,45,D.Morten (own record),30.7,18.6,
+Bermuda,18,BAT,,W.Weight,46,L,LM,D.Hemp,L,RM,,yes,M,retired; fills unknown slot,BAT,4,46,W.Weight (own record),27.8,24.6,
+Bermuda,19,BWL,,C.Johnson,56,R,RM,M.Jones,R,RFM,,yes,L,retired; fills unknown slot,PACE,4,56,C.Johnson (own record),29.4,27.2,
+Bermuda,20,BAT,,G.Strathen,61,R,RM,S.Outerbridge,R,RM,,,L,retired; fills unknown slot,OPEN,4,61,G.Strathen (own record),31.9,25.0,
+Canada,1,OBT,,D.Chutney,891,R,ROFF,J.Buttar,R,RFM,,yes,L,Jaskarandeep Buttar,BAT,3,891,D.Chutney (own record),37.6,11.4,
+Canada,2,OBT,,I.Mahatra,895,R,ROFF,N.Kirton,L,RM,yes,yes,M,Nicholas Kirton,BAT,3,895,I.Mahatra (own record),41.8,24.4,yes
+Canada,3,ALL,C,J.Davids,880,R,ROFF,D.Bajwa,R,ROFF,,,M,captain slot (captain),AR,3,880,J.Davids (own record),48.1,42.2,yes
+Canada,4,BAT,,I.Bilworth,881,R,RM,Y.Samra,L,ROFF,yes,yes,H,verified bat,OPEN,3,881,I.Bilworth (own record),43.2,3.6,yes
+Canada,5,BAT,,H.Dillen,887,R,RM,N.Dhaliwal,R,RFM,,yes,H,verified,OPEN,3,887,H.Dillen (own record),41.9,1.2,yes
+Canada,6,BAT,,Z.Sertarti,882,R,RM,H.Thaker,R,ROFF,,yes,H,verified,BAT,3,882,Z.Sertarti (own record),41.2,1.6,yes
+Canada,7,BAT,,N.de Grouse,894,R,RM,Saad Bin Zafar,L,LORTH,yes,yes,M,vice-captain,BAT,3,894,N.de Grouse (own record),39.5,31.4,yes
+Canada,8,WK,,A.Begal,888,R,RM,S.Movva,R,RM,,,M,"Shreyas Movva, keeper",WK,3,888,A.Begal (own record),34.0,3.2,yes
+Canada,9,OBW,,A.Paterson,897,R,RM,D.Heyliger,R,RFM,,yes,M,Dilon Heyliger,PACE,3,897,A.Paterson (own record),32.5,42.0,yes
+Canada,10,OBW,,H.Johnson,886,R,RFM,K.Sana,L,LFM,yes,yes,M,Kaleem Sana,PACE,3,886,H.Johnson (own record),31.1,45.2,yes
+Canada,11,SBW,,B.Seabren,884,R,LORTH,S.Sharma,R,ROFF,,yes,H,bowls off-break (ESPNcricinfo),SPIN,3,884,B.Seabren (own record),31.2,40.2,yes
+Canada,12,BAT,,J.Harrington,885,R,ROFF,J.Davison,R,ROFF,,,M,retired; fills unknown slot,BAT,3,885,J.Harrington (own record),39.2,26.2,
+Canada,13,BAT,,N.Ipsen,879,R,RM,K.Tathgur,R,ROFF,,yes,H,keeper-batter; verified,BAT,3,879,N.Ipsen (own record),35.7,30.6,
+Canada,14,BAT,,S.Dhemiran,889,L,LORTH,R.Singh,R,ROFF,yes,yes,H,verified,BAT,3,889,S.Dhemiran (own record),40.5,39.4,yes
+Canada,15,WK,,A.Semid,892,R,ROFF,Ansh Patel,R,LWRIST,,yes,H,left-arm wrist spin (ESPNcricinfo),WK,3,892,A.Semid (own record),33.0,8.8,
+Canada,16,BWL,,A.Costingten,883,R,RFM,U.Bhatti,L,LFM,yes,yes,L,retired; fills unknown slot,PACE,3,883,A.Costingten (own record),31.7,42.0,
+Canada,17,BWL,,E.Sinathen,898,R,RFM,H.Osinde,R,RFM,,,M,retired; fills unknown slot,PACE,3,898,E.Sinathen (own record),34.8,35.2,
+Canada,18,BAT,,F.Saur,890,R,ROFF,A.Hundal,R,RM,,yes,H,verified,BAT,3,890,F.Saur (own record),30.5,14.2,
+Canada,19,SBW,,K.Sandersen,896,R,LORTH,B.Rao,R,RLEG,,yes,L,retired; fills unknown slot,SPIN,3,896,K.Sandersen (own record),20.6,27.4,
+Canada,20,SBW,,Z.Hasein,893,L,RLEG,J.Siddiqui,R,RLEG,yes,,L,retired; fills unknown slot,SPIN,3,893,Z.Hasein (own record),24.2,36.6,
+England,1,OBT,,A.Strauss,785,L,LM,Z.Crawley,R,LM,yes,,H,,OPEN,2,785,A.Strauss (own record),55.1,3.6,yes
+England,2,OBT,,M.Trescothick,827,L,RM,J.Root,R,ROFF,yes,yes,H,,BAT,1,827,M.Trescothick (own record),56.5,40.4,yes
+England,3,BAT,C,M.Vaughan,830,R,ROFF,B.Stokes,L,RFM,yes,yes,H,captain slot (Test captain),AR,1,633,A.Flinsten,54.8,54.2,yes
+England,4,BAT,,I.Bell,617,R,RM,H.Brook,R,RM,,,H,white-ball captain,BAT,1,617,I.Bell (own record),55.5,38.2,yes
+England,5,BAT,,K.Pietersen,693,R,ROFF,B.Duckett,L,RM,yes,yes,H,,OPEN,1,693,K.Pietersen (own record),56.6,37.4,yes
+England,6,ALL,,A.Flintoff,622,R,RFM,L.Dawson,L,LORTH,yes,yes,H,,AR,2,622,A.Flintoff (own record),54.8,54.2,
+England,7,ALL,,P.Collingwood,660,R,RM,J.Bethell,L,LORTH,yes,yes,H,,AR,2,660,P.Collingwood (own record),51.5,49.0,
+England,8,WK,,G.Jones,649,R,RM,J.Buttler,R,RM,,,H,keeper,WK,1,649,G.Jones (own record),49.5,2.0,
+England,9,SBW,,A.Giles,582,R,LORTH,S.Bashir,R,ROFF,,yes,H,,SPIN,2,582,A.Giles (own record),41.9,46.8,yes
+England,10,OBW,,M.Hoggard,770,R,RFM,J.Archer,R,RF,,yes,H,,PACE,1,770,M.Hoggard (own record),38.0,54.2,yes
+England,11,OBW,,S.Harmison,640,R,RF,M.Wood,R,RF,,,H,,PACE,1,640,S.Harmison (own record),36.4,55.4,yes
+England,12,BAT,,A.Cook,607,L,ROFF,O.Pope,R,ROFF,yes,,H,,BAT,2,607,A.Cook (own record),55.1,8.4,yes
+England,13,WK,,C.Read,842,R,RM,J.Smith,R,RM,,,H,keeper,WK,2,842,C.Read (own record),52.2,2.8,yes
+England,14,BAT,,J.Dalrymple,602,R,ROFF,P.Salt,R,ROFF,,,H,,OPEN,2,602,J.Dalrymple (own record),44.8,35.0,
+England,15,ASP,,I.Blackwell,621,L,LORTH,B.Carse,R,RF,yes,yes,H,,PACE,2,644,G.Napier,42.7,43.0,
+England,16,BWL,,S.Jones,571,L,RFM,G.Atkinson,R,RF,yes,yes,H,,PACE,2,571,S.Jones (own record),37.5,53.2,yes
+England,17,BWL,,L.Plunkett,721,R,RFM,J.Overton,R,RF,,yes,H,,PACE,2,721,L.Plunkett (own record),39.1,52.6,
+England,18,BWL,,Sajid Mahmood,674,R,RFM,J.Tongue,R,RF,,yes,H,,PACE,2,674,Sajid Mahmood (own record),36.8,47.2,
+England,19,SBW,,M.Panesar,804,L,LORTH,A.Rashid,R,RLEG,yes,yes,H,,SPIN,1,804,M.Panesar (own record),34.2,46.6,
+England,20,BWL,,J.Anderson,615,L,RFM,M.Potts,R,RFM,yes,,H,,PACE,2,615,J.Anderson (own record),31.5,51.0,
+India,1,OBT,,G.Gemphir,534,L,RLEG,K.L.Rahul,R,ROFF,yes,yes,H,,BAT,1,534,G.Gemphir (own record),47.8,38.4,
+India,2,OBT,,V.Seway,530,R,ROFF,S.Iyer,R,RLEG,,yes,H,,BAT,2,530,V.Seway (own record),54.8,39.8,yes
+India,3,BAT,,S.Tendehar,527,R,RLEG,R.Sharma,R,ROFF,,yes,H,,OPEN,1,527,S.Tendehar (own record),60.0,41.2,yes
+India,4,BAT,,R.Dravia,525,R,ROFF,V.Kohli,R,RM,,yes,H,,BAT,1,525,R.Dravia (own record),57.5,32.6,yes
+India,5,BAT,C,S.Gungly,526,L,RM,S.Gill,R,RM,yes,,H,captain slot,OPEN,1,526,S.Gungly (own record),54.8,41.0,yes
+India,6,ALL,,Yevray Singh,554,L,LORTH,H.Pandya,R,RFM,yes,yes,H,replaces S.Sudharsan; in ALL slot 14 (in-game labels belong to the slot),AR,1,554,Yevray Singh (own record),50.3,41.8,yes
+India,7,WKB,,D.Dhenier,545,R,ROFF,R.Pant,L,LORTH,yes,yes,H,keeper,WK,1,545,D.Dhenier (own record),50.8,8.6,yes
+India,8,SBW,,Hurvaj Singh,551,R,ROFF,R.Ashwin,R,ROFF,,,H,your pick,SPIN,1,551,Hurvaj Singh (own record),40.2,50.8,
+India,9,OBW,,A.Agercker,536,R,RFM,M.Shami,R,RF,,yes,H,replaces T.Natarajan,PACE,1,536,A.Agercker (own record),38.1,49.8,yes
+India,10,OBW,,Z.Kalm,558,R,LFM,J.Bumrah,R,RF,,yes,H,,PACE,1,558,Z.Kalm (own record),38.2,53.0,yes
+India,11,BWL,,A.Naharem,549,R,LM,M.Siraj,R,RF,,yes,H,,PACE,2,549,A.Naharem (own record),35.5,47.0,
+India,12,BAT,,V.Lexingten,531,R,ROFF,Y.Jaiswal,L,RLEG,yes,yes,H,opener; moved from slot 12,OPEN,1,531,V.Lexingten (own record),54.1,34.6,
+India,13,BAT,,D.Monika,556,L,LORTH,N.Kumar Reddy,R,RFM,yes,yes,H,moved to BAT slot 12 so Hardik takes an ALL slot,AR,2,71,T.Josephson,30.7,44.2,
+India,14,ALL,,S.Bengel,553,R,RFM,R.Jadeja,L,LORTH,yes,yes,H,,AR,1,553,S.Bengel (own record),48.1,40.0,yes
+India,15,BAT,,M.Keph,544,R,ROFF,A.Patel,L,LORTH,yes,yes,H,,AR,2,256,P.Harris,37.4,44.6,
+India,16,WK,,P.Partell,552,L,LORTH,D.Jurel,R,ROFF,yes,yes,H,keeper,WK,2,552,P.Partell (own record),45.7,10.6,
+India,17,SBW,,J.Krumble,524,R,RLEG,K.Yadav,L,LWRIST,yes,yes,H,,SPIN,1,524,J.Krumble (own record),43.5,51.8,yes
+India,18,SBW,,M.Kerthick,543,L,LORTH,Y.Chahal,R,RLEG,yes,yes,H,,SPIN,2,543,M.Kerthick (own record),40.0,45.6,
+India,19,OBW,,I.Parthen,562,L,LFM,H.Rana,R,RFM,yes,yes,H,replaces J.Unadkat,PACE,2,562,I.Parthen (own record),32.2,48.2,yes
+India,20,OBW,,L.Balije,541,R,RFM,Arshdeep Singh,L,LFM,yes,yes,H,,PACE,2,541,L.Balije (own record),28.7,44.6,
+Ireland,1,WK,,N.O'Brin,69,L,ROFF,L.Tucker,R,ROFF,yes,,H,keeper,WK,3,69,N.O'Brin (own record),41.2,8.6,yes
+Ireland,2,OBT,,W.Peterfold,85,L,RM,H.Tector,R,ROFF,yes,yes,H,,BAT,3,85,W.Peterfold (own record),42.5,20.0,yes
+Ireland,3,BAT,,E.Joich,80,L,RM,A.Balbirnie,R,RM,yes,,H,,OPEN,3,80,E.Joich (own record),49.5,5.6,yes
+Ireland,4,ASP,,A.Wiete,66,R,ROFF,C.Campher,R,RFM,,yes,H,,AR,3,66,A.Wiete (own record),42.8,39.2,yes
+Ireland,5,ALL,,P.Gallespe,74,R,RM,G.Delany,R,RLEG,,yes,H,,AR,3,74,P.Gallespe (own record),38.0,28.2,
+Ireland,6,BAT,,J.Moltens,72,R,RM,T.Tector,R,ROFF,,yes,H,bowls off-break,BAT,3,72,J.Moltens (own record),40.7,33.8,
+Ireland,7,ALL,,K.O'Brin,76,R,RFM,A.McBrine,L,ROFF,yes,yes,H,,AR,3,76,K.O'Brin (own record),39.8,42.4,yes
+Ireland,8,BAT,C,K.Carell,86,R,LORTH,P.Stirling,R,ROFF,,yes,H,captain slot,BAT,1,86,K.Carell (own record),33.3,26.4,yes
+Ireland,9,ALL,,A.Bothern,70,L,RM,G.Dockrell,L,LORTH,,yes,H,,AR,3,70,A.Bothern (own record),37.4,43.2,yes
+Ireland,10,BWL,,D.Lendfer-Smyth,84,R,RFM,C.Young,R,RFM,,,H,,PACE,3,84,D.Lendfer-Smyth (own record),26.8,44.0,yes
+Ireland,11,OBW,,A.McCoultry,78,R,RFM,B.McCarthy,R,RFM,,,H,,PACE,3,78,A.McCoultry (own record),13.5,40.0,yes
+Ireland,12,WKB,,J.Brai,67,L,LORTH,N.Rock,L,LORTH,,,M,keeper,WK,3,67,J.Brai (own record),39.0,39.8,
+Ireland,13,ASP,,K.McKernen,77,R,ROFF,M.Adair,R,RFM,,yes,H,,AR,3,77,K.McKernen (own record),39.4,34.6,yes
+Ireland,14,ALL,,P.Morney,75,R,RM,M.Humphreys,R,LORTH,,yes,H,verified,AR,3,75,P.Morney (own record),31.9,39.2,
+Ireland,15,BWL,,T.Josephson,71,R,RFM,J.Little,R,LFM,,yes,M,bat hand unsure,PACE,3,71,T.Josephson (own record),30.7,44.2,yes
+Ireland,16,ALL,,E.Mergon,79,L,RM,S.Doheny,R,RM,yes,,H,verified,AR,3,79,E.Mergon (own record),37.0,35.4,
+Ireland,17,BAT,,D.Joich,83,R,RM,R.Adair,R,RM,,,M,,BAT,3,83,D.Joich (own record),37.2,14.8,
+Ireland,18,BAT,,R.Harris,81,L,LORTH,P.Moor,R,RM,yes,yes,M,keeper,BAT,3,81,R.Harris (own record),38.3,23.6,
+Ireland,19,BAT,,C.Anderson,82,L,RM,G.Hume,L,RFM,,yes,H,left-hand bat (ESPNcricinfo),BAT,3,82,C.Anderson (own record),29.0,27.0,
+Ireland,20,BAT,,J.Morney,73,L,RM,B.White,R,RLEG,yes,yes,M,,BAT,3,73,J.Morney (own record),18.8,19.4,
+Kenya,1,OWK,,D.Ontoya,505,R,RM,S.Singh,R,RM,,,L,"Sukhdeep Singh, keeper",WK,4,505,D.Ontoya (own record),38.3,2.8,
+Kenya,2,OBT,,R.Sharmen,518,R,RFM,Rakep Patel,R,RFM,,,L,,OPEN,4,518,R.Sharmen (own record),45.8,26.8,yes
+Kenya,3,ALL,C,S.Tirol,523,R,RM,D.Gondaria,R,ROFF,,yes,L,captain slot (captain 2025),AR,4,523,S.Tirol (own record),50.7,39.6,yes
+Kenya,4,BAT,,H.Moody,504,L,ROFF,S.Bhudia,R,ROFF,yes,,L,,BAT,4,504,H.Moody (own record),45.2,28.4,yes
+Kenya,5,BAT,,B.Paters,519,R,LORTH,P.Sharma,R,LORTH,,,L,Pushkar Sharma,BAT,4,519,B.Paters (own record),42.3,34.8,yes
+Kenya,6,SBW,,C.Ontoya,521,R,RLEG,Vishil Patel,L,LORTH,yes,yes,L,,SPIN,4,521,C.Ontoya (own record),38.5,42.0,yes
+Kenya,7,OWK,,K.Otto,514,R,RM,Rushab Patel,R,RM,,,L,,WK,4,514,K.Otto (own record),45.1,5.0,yes
+Kenya,8,BAT,,M.Ombert,520,R,ROFF,N.Mugabe,R,ROFF,,,L,,BAT,4,520,M.Ombert (own record),34.1,8.8,yes
+Kenya,9,BWL,,P.Orten,512,R,RFM,T.Odoyo,R,RFM,,,M,retired; fills unknown slot,PACE,4,512,P.Orten (own record),33.9,35.4,yes
+Kenya,10,OBW,,M.Saki,515,R,RFM,P.Langat,R,RFM,,,L,,PACE,4,515,M.Saki (own record),33.0,39.4,yes
+Kenya,11,BWL,,R.Aquart,513,R,RFM,L.Ndandason,R,RFM,,,L,,PACE,4,513,R.Aquart (own record),23.0,45.4,yes
+Kenya,12,ASP,,M.Odenth,508,R,ROFF,N.Hirani,R,ROFF,,,L,,AR,4,508,M.Odenth (own record),43.2,37.8,
+Kenya,13,ALL,,T.Saki,517,R,RM,J.Kundi,R,RM,,,L,Jasraj Kundi,AR,4,517,T.Saki (own record),37.8,32.6,
+Kenya,14,ALL,,T.Odenko,516,R,RFM,Sachin Gill,R,RM,,yes,L,,AR,4,516,T.Odenko (own record),41.8,43.0,
+Kenya,15,BAT,,A.Bhurma,507,R,RM,S.Tikolo,R,ROFF,,yes,H,retired; fills unknown slot,BAT,4,507,A.Bhurma (own record),38.4,3.6,yes
+Kenya,16,BWL,,J.Alberts,509,R,RFM,Vraj Patel,R,RFM,,,L,,PACE,4,509,J.Alberts (own record),33.8,31.2,
+Kenya,17,BWL,,A.Lucien,511,R,RM,C.Obuya,R,RLEG,,yes,M,retired; fills unknown slot,SPIN,4,206,D.Michelson,35.2,40.6,
+Kenya,18,WK,,A.Jameson,522,R,RM,D.Obuya,R,RM,,,M,retired; fills unknown slot; keeper,WK,4,522,A.Jameson (own record),33.1,2.4,
+Kenya,19,BWL,,L.Osmand,506,R,RM,N.Odhiambo,R,RFM,,yes,M,retired; fills unknown slot,PACE,4,506,L.Osmand (own record),30.5,24.0,
+Kenya,20,BAT,,M.Paterson,510,R,RM,F.Mutua,R,RM,,,L,,BAT,4,510,M.Paterson (own record),26.5,1.0,
+Namibia,1,OWK,,M.Kraig,487,R,RM,Z.Green,L,RM,yes,,M,opening keeper,WK,3,487,M.Kraig (own record),37.5,2.4,yes
+Namibia,2,OBT,,A.Barker,485,R,RLEG,N.Loftie-Eaton,L,ROFF,yes,yes,M,,OPEN,3,485,A.Barker (own record),43.2,32.2,yes
+Namibia,3,BAT,,D.Kelder,495,R,ROFF,J.Kotze,L,ROFF,yes,,H,"left-hand bat, keeper",BAT,3,495,D.Kelder (own record),40.9,33.6,yes
+Namibia,4,SBW,C,D.Kurtz,489,R,ROFF,G.Erasmus,R,ROFF,,,H,captain slot (captain),SPIN,3,489,D.Kurtz (own record),38.9,32.2,yes
+Namibia,5,BAT,,B.Murten,490,R,ROFF,J.Smit,L,LFM,yes,yes,M,JJ Smit,BAT,3,490,B.Murten (own record),37.7,15.0,yes
+Namibia,6,OBT,,S.Swanpool,502,R,RM,L.Steenkamp,R,RM,,,L,,OPEN,3,502,S.Swanpool (own record),36.7,2.6,yes
+Namibia,7,WK,,M.van Scherl,492,R,ROFF,J.Balt,R,ROFF,,,L,"JC Balt, keeper?",WK,3,492,M.van Scherl (own record),35.9,8.0,
+Namibia,8,BAT,,H.Ludwig,501,R,RM,A.Volschenk,R,RM,,,L,reserve,BAT,3,501,H.Ludwig (own record),34.3,24.4,
+Namibia,9,OBW,,G.Snowmen,498,R,RFM,D.Wiese,R,RFM,,,H,retired; fills unknown slot,PACE,3,498,G.Snowmen (own record),31.8,38.4,yes
+Namibia,10,OBW,,R.van Vulfen,497,R,RFM,B.Shikongo,R,RFM,,,M,,PACE,3,497,R.van Vulfen (own record),33.1,42.4,yes
+Namibia,11,BWL,,L.Barker,486,R,RM,R.Trumpelmann,L,LFM,yes,yes,M,,PACE,3,486,L.Barker (own record),30.5,38.0,yes
+Namibia,12,BWL,,B.van Road,491,R,RM,J.Frylinck,L,LFM,yes,yes,M,,PACE,3,491,B.van Road (own record),33.2,35.6,yes
+Namibia,13,BAT,,J.van der Mair,488,R,ROFF,D.Leicher,R,RM,,yes,L,,BAT,3,488,J.van der Mair (own record),33.1,12.4,
+Namibia,14,BWL,,S.Barker,496,R,RFM,M.Heingo,R,RFM,,,L,,PACE,3,496,S.Barker (own record),30.8,32.4,
+Namibia,15,BWL,,B.Katze,484,R,RFM,J.Brassell,R,RFM,,,L,,PACE,3,484,B.Katze (own record),29.1,34.2,
+Namibia,16,SBW,,L.Lowis,499,R,LORTH,B.Scholtz,R,LORTH,,,M,bat hand unsure,SPIN,3,499,L.Lowis (own record),24.9,29.4,yes
+Namibia,17,OBT,,R.Waters,500,R,RM,W.Myburgh,R,RM,,,L,WP Myburgh,OPEN,3,500,R.Waters (own record),26.4,2.0,
+Namibia,18,BAT,,J.Glenn-Spitsen,493,R,RM,M.Kruger,R,RM,,,L,Malan Kruger,BAT,3,493,J.Glenn-Spitsen (own record),24.3,3.2,
+Namibia,19,BAT,,G.Cloister,503,R,RM,M.van Lingen,L,LM,yes,yes,M,,BAT,3,503,G.Cloister (own record),22.2,5.2,
+Namibia,20,BWL,,R.Schwartz,494,R,RFM,T.Lungameni,R,RFM,,,L,,PACE,3,494,R.Schwartz (own record),22.2,29.8,
+Netherlands,1,OBT,,D.van Berg,480,R,RLEG,T.Nidamanuru,R,RM,,yes,M,,BAT,3,480,D.van Berg (own record),39.2,34.0,yes
+Netherlands,2,OBT,C,J.Keisterberg,477,R,RM,B.de Leede,R,RFM,,yes,H,captain slot; Bas de Leede captain from Aug 2026,AR,1,633,A.Flinsten,54.8,54.2,yes
+Netherlands,3,BAT,,K.van Nordwick,471,R,RM,M.O'Dowd,R,RLEG,,yes,H,,OPEN,3,471,K.van Nordwick (own record),45.2,7.6,yes
+Netherlands,4,BAT,,B.Zuidreth,463,R,RM,Vikramjit Singh,L,ROFF,yes,yes,H,,BAT,3,463,B.Zuidreth (own record),41.8,35.2,yes
+Netherlands,5,ALL,,T.de Leighs,469,R,RM,S.Engelbrecht,R,ROFF,,yes,M,,AR,3,469,T.de Leighs (own record),40.2,33.0,yes
+Netherlands,6,BAT,,L.van Triest,470,L,LM,M.Levitt,R,LM,yes,,M,,BAT,3,470,L.van Triest (own record),38.3,37.8,yes
+Netherlands,7,WK,,J.Smiths,482,R,ROFF,S.Edwards,R,RM,,yes,H,moved from captain slot,WK,3,482,J.Smiths (own record),33.8,10.0,yes
+Netherlands,8,OBW,,E.Schwartz,475,R,RFM,P.van Meekeren,R,RF,,yes,H,,PACE,3,475,E.Schwartz (own record),36.6,34.4,yes
+Netherlands,9,SBW,,A.Rejher,483,R,ROFF,A.Dutt,R,ROFF,,,H,,SPIN,3,483,A.Rejher (own record),30.2,39.4,yes
+Netherlands,10,BWL,,R.Neiderman,481,R,RFM,L.van Beek,R,RFM,,,H,,PACE,3,481,R.Neiderman (own record),25.2,34.0,yes
+Netherlands,11,OBW,,V.Grandview,478,R,RM,V.Kingma,R,RFM,,yes,M,,PACE,3,478,V.Grandview (own record),20.8,29.4,
+Netherlands,12,ALL,,H.Molton,465,L,LM,Shariz Ahmad,R,RLEG,yes,yes,M,,AR,3,465,H.Molton (own record),35.9,31.6,
+Netherlands,13,BAT,,N.Stratten,464,R,ROFF,T.Pringle,L,LORTH,yes,yes,M,,BAT,3,464,N.Stratten (own record),33.9,31.4,
+Netherlands,14,WK,,R.Schwaben,479,R,RM,Z.Lion-Cachet,R,RM,,,H,verified,WK,3,479,R.Schwaben (own record),31.9,3.4,
+Netherlands,15,BWL,,Aziz Kalm,467,R,RM,F.Klaassen,R,LFM,,yes,H,verified,PACE,3,467,Aziz Kalm (own record),31.9,31.4,
+Netherlands,16,BAT,,R.Baillie,466,R,ROFF,S.Zulfiqar,R,RLEG,,yes,H,verified,BAT,3,466,R.Baillie (own record),34.1,25.2,
+Netherlands,17,SBW,,J.Eisner,474,R,LORTH,R.van der Merwe,L,LORTH,yes,,H,,SPIN,3,474,J.Eisner (own record),28.8,30.6,yes
+Netherlands,18,ALL,,Z.Achmir,468,R,RM,N.Croes,R,ROFF,,yes,M,keeper,WK,3,336,M.Humphreys,39.1,7.6,
+Netherlands,19,BAT,,R.van Osteraich,472,R,ROFF,W.Barresi,R,ROFF,,,M,,BAT,3,472,R.van Osteraich (own record),24.2,7.8,
+Netherlands,20,BWL,,S.Goth,476,L,RFM,K.Klein,R,RFM,yes,,M,,PACE,3,476,S.Goth (own record),22.0,27.0,
+New Zealand,1,OBT,,J.How,440,R,RM,W.Young,R,RM,,,H,,OPEN,2,440,J.How (own record),48.7,12.0,yes
+New Zealand,2,OBT,,H.Marshall,456,R,RM,K.Williamson,R,ROFF,,yes,H,,BAT,1,456,H.Marshall (own record),49.5,25.4,yes
+New Zealand,3,BAT,C,S.Fleming,404,L,RM,T.Latham,L,RM,,,H,captain slot (Test captain),BAT,2,404,S.Fleming (own record),54.0,10.2,yes
+New Zealand,4,BAT,,P.Fulton,403,R,RM,D.Conway,L,RM,yes,,H,,OPEN,1,403,P.Fulton (own record),52.0,43.2,yes
+New Zealand,5,BAT,,N.Astle,428,R,RM,G.Phillips,R,ROFF,,yes,H,,BAT,1,428,N.Astle (own record),49.3,46.4,yes
+New Zealand,6,ALL,,S.Styris,419,R,RM,R.Ravindra,L,LORTH,yes,yes,H,,AR,1,419,S.Styris (own record),50.5,52.2,yes
+New Zealand,7,ALL,,J.Oram,426,L,RFM,N.Smith,R,RFM,yes,,H,,AR,2,426,J.Oram (own record),44.9,51.0,
+New Zealand,8,WK,,B.McCullum,432,R,RM,T.Blundell,R,RM,,,H,keeper,WK,2,432,B.McCullum (own record),43.2,9.2,yes
+New Zealand,9,SBW,,D.Vettori,436,L,LORTH,M.Santner,L,LORTH,,,H,white-ball captain,SPIN,1,436,D.Vettori (own record),43.3,49.2,yes
+New Zealand,10,OBW,,S.Bond,420,R,RF,M.Henry,R,RFM,,yes,H,,PACE,1,420,S.Bond (own record),36.6,57.4,yes
+New Zealand,11,OBW,,C.Martin,441,R,RFM,K.Jamieson,R,RFM,,,H,,PACE,2,441,C.Martin (own record),31.6,49.2,
+New Zealand,12,OBT,,M.Sinclair,450,R,RM,T.Seifert,R,RM,,,H,keeper,WK,2,92,S.Corley,39.2,2.6,
+New Zealand,13,OBT,,L.Vincent,418,R,RM,D.Mitchell,R,RM,,,H,,BAT,2,418,L.Vincent (own record),48.7,9.6,yes
+New Zealand,14,BAT,,R.Taylor,430,R,ROFF,M.Chapman,L,LORTH,yes,yes,H,,OPEN,2,430,R.Taylor (own record),46.2,37.6,
+New Zealand,15,OBW,,K.Mills,460,R,RFM,Z.Foulkes,R,RFM,,,M,,PACE,2,460,K.Mills (own record),43.9,46.2,
+New Zealand,16,OBT,,M.Papps,455,R,RM,F.Allen,R,RM,,,H,,OPEN,2,455,M.Papps (own record),44.2,1.4,
+New Zealand,17,BWL,,A.Adams,457,R,RFM,J.Duffy,R,RFM,,,H,,PACE,2,457,A.Adams (own record),41.0,51.6,
+New Zealand,18,BWL,,M.Mason,449,R,RFM,L.Ferguson,R,RF,,yes,H,,PACE,2,449,M.Mason (own record),37.4,52.2,
+New Zealand,19,BWL,,J.Franklin,443,L,LFM,W.O'Rourke,R,RF,yes,yes,H,,PACE,2,443,J.Franklin (own record),38.1,55.6,yes
+New Zealand,20,SBW,,J.Patel,439,R,ROFF,I.Sodhi,R,RLEG,,yes,H,,SPIN,2,439,J.Patel (own record),28.5,47.4,
+Pakistan,1,OBT,,Shara Aphred,372,R,RLEG,S.Farhan,R,ROFF,,yes,H,Sahibzada Farhan,BAT,2,372,Shara Aphred (own record),51.8,48.2,
+Pakistan,2,OBT,,Taufeiq Umer,373,L,ROFF,Saim Ayub,L,ROFF,,,H,,OPEN,2,373,Taufeiq Umer (own record),53.4,38.4,yes
+Pakistan,3,BAT,C,Inzemen-ul-Haiq,400,R,LORTH,Babar Azam,R,ROFF,,yes,H,captain slot; Babar Azam Test captain from Jul 2026,BAT,1,400,Inzemen-ul-Haiq (own record),56.3,37.0,yes
+Pakistan,4,BAT,,Mohammed Yosef,382,R,RM,Fakhar Zaman,L,ROFF,yes,yes,H,,OPEN,1,382,Mohammed Yosef (own record),56.2,10.0,yes
+Pakistan,5,BAT,,Yonas Khan,399,R,RLEG,Saud Shakeel,L,LORTH,yes,yes,H,,BAT,2,399,Yonas Khan (own record),52.8,24.0,yes
+Pakistan,6,ALL,,Abdel Razzeq,376,R,RFM,Faheem Ashraf,L,RFM,yes,,H,,AR,2,376,Abdel Razzeq (own record),50.8,53.0,yes
+Pakistan,7,WK,,Kemran Akmel,359,R,RM,M.Rizwan,R,RM,,,H,keeper,WK,1,359,Kemran Akmel (own record),48.3,11.4,yes
+Pakistan,8,OBW,,Mahmood Sani,379,R,RF,Shaheen Afridi,L,LF,yes,yes,H,ODI captain,PACE,1,379,Mahmood Sani (own record),36.2,48.4,yes
+Pakistan,9,BWL,,Nevid-ul-Heq,393,R,RFM,Haris Rauf,R,RF,,yes,H,,PACE,1,393,Nevid-ul-Heq (own record),38.0,47.4,yes
+Pakistan,10,OBW,,Shadid Akhti,364,R,RF,Naseem Shah,R,RF,,,H,,PACE,1,364,Shadid Akhti (own record),36.2,56.2,yes
+Pakistan,11,SBW,,Danis Kenaria,370,R,RLEG,Sajid Khan,R,ROFF,,yes,H,,SPIN,2,370,Danis Kenaria (own record),33.8,49.8,
+Pakistan,12,ASP,,Shahid Melik,367,R,ROFF,Khushdil Shah,L,LORTH,yes,yes,H,,AR,2,367,Shahid Melik (own record),46.5,44.8,
+Pakistan,13,ALL,,Azher Mohammad,389,R,RFM,Salman Agha,R,ROFF,,yes,H,T20 captain,AR,2,389,Azher Mohammad (own record),50.1,51.2,yes
+Pakistan,14,BAT,,Asin Kermel,386,L,LORTH,Kamran Ghulam,R,LORTH,yes,,H,,BAT,2,386,Asin Kermel (own record),45.2,33.0,
+Pakistan,15,OBT,,Mohammod Hafiz,383,R,ROFF,M.Haris,R,LORTH,,yes,H,keeper,OPEN,2,383,Mohammod Hafiz (own record),43.9,37.6,
+Pakistan,16,OBT,,Imran Ferquat,378,L,RLEG,Imam-ul-Haq,L,RLEG,,,H,,OPEN,2,378,Imran Ferquat (own record),43.6,40.0,
+Pakistan,17,SBW,,Sarja Muchte,365,R,ROFF,Abrar Ahmed,R,RLEG,,yes,H,,SPIN,2,365,Sarja Muchte (own record),40.6,50.0,yes
+Pakistan,18,BAT,,Yesir Hemad,396,R,ROFF,Shan Masood,L,RM,yes,yes,H,moved from captain slot,BAT,2,396,Yesir Hemad (own record),41.3,29.4,
+Pakistan,19,OBT,,Salmen Buetts,368,L,LORTH,A.Shafique,R,ROFF,yes,yes,H,,OPEN,2,368,Salmen Buetts (own record),41.2,16.2,
+Pakistan,20,BWL,,Umhar Gel,375,R,RFM,Hasan Ali,R,RFM,,,H,,PACE,2,375,Umhar Gel (own record),25.8,46.8,
+Scotland,1,OBT,,S.Haynes,108,R,RM,O.Hairs,L,ROFF,yes,yes,M,,BAT,3,108,S.Haynes (own record),43.8,19.0,
+Scotland,2,OBT,,D.Lockyear,88,R,RM,M.Jones,R,RM,,,M,Michael Jones,OPEN,3,88,D.Lockyear (own record),46.2,7.8,yes
+Scotland,3,ALL,,R.Watkins,93,R,RM,M.Leask,R,ROFF,,yes,H,,AR,1,93,R.Watkins (own record),49.3,53.8,yes
+Scotland,4,ALL,C,C.Walters,116,R,RM,R.Berrington,R,RM,,,H,captain slot,AR,3,116,C.Walters (own record),48.8,50.8,yes
+Scotland,5,BAT,,F.West,101,R,RM,G.Munsey,L,RM,yes,,H,,OPEN,3,101,F.West (own record),46.8,4.4,yes
+Scotland,6,ALL,,C.Ellis,111,R,RFM,B.McMullen,R,RM,,yes,H,,AR,3,111,C.Ellis (own record),43.3,45.6,yes
+Scotland,7,BAT,,C.Carr,102,R,ROFF,F.McCreath,R,RM,,yes,M,,BAT,3,102,C.Carr (own record),40.2,34.0,
+Scotland,8,WKB,,S.Corley,92,R,RM,C.Tear,R,RM,,,H,keeper; verified,WK,3,92,S.Corley (own record),39.2,2.6,
+Scotland,9,ASP,,B.Malone,95,R,ROFF,M.Watt,L,LORTH,yes,yes,H,,AR,3,95,B.Malone (own record),41.0,44.8,yes
+Scotland,10,OBW,,B.Amin,98,R,LFM,B.Wheal,R,RF,,yes,H,,PACE,3,98,B.Amin (own record),39.8,49.6,yes
+Scotland,11,OBW,,P.Higgins,104,R,RFM,B.Currie,R,LFM,,yes,M,bat hand unsure,PACE,3,104,P.Higgins (own record),35.2,48.0,yes
+Scotland,12,ALL,,I.Stead,122,R,RFM,C.Greaves,R,RLEG,,yes,M,,AR,3,122,I.Stead (own record),43.2,41.4,yes
+Scotland,13,SBW,,M.Smitts,123,L,ROFF,H.Tahir,R,LORTH,yes,yes,L,bat hand unsure,SPIN,3,123,M.Smitts (own record),41.2,41.0,
+Scotland,14,WK,,M.Scott,124,R,RM,M.Cross,R,RM,,,H,keeper,WK,3,124,M.Scott (own record),39.3,4.2,yes
+Scotland,15,ASP,,A.Sharif,100,R,RLEG,J.Jarvis,R,RM,,yes,H,verified,AR,3,100,A.Sharif (own record),39.6,37.4,
+Scotland,16,BWL,,J.Singh,105,R,RM,C.Cassell,R,RFM,,yes,M,,PACE,3,105,J.Singh (own record),38.5,43.4,
+Scotland,17,BWL,,J.Biggs,121,R,RFM,S.Sharif,R,RFM,,,H,,PACE,3,121,J.Biggs (own record),36.2,50.2,yes
+Scotland,18,WK,,J.Keegan,119,R,RM,T.Mackintosh,R,RM,,,M,keeper,WK,3,119,J.Keegan (own record),37.1,3.6,
+Scotland,19,BWL,,P.Cameron,107,L,LFM,G.Main,R,RFM,yes,yes,M,,PACE,3,107,P.Cameron (own record),32.9,46.2,
+Scotland,20,BWL,,G.Gidler,106,R,RFM,C.Sole,R,RF,,yes,H,,PACE,3,106,G.Gidler (own record),31.8,34.8,
+South Africa,1,OBT,,B.Dippenaar,271,R,ROFF,T.Stubbs,R,ROFF,,,H,,BAT,2,271,B.Dippenaar (own record),53.1,14.6,yes
+South Africa,2,OBT,C,G.Smith,301,L,ROFF,T.Bavuma,R,RM,yes,yes,H,captain slot,OPEN,1,301,G.Smith (own record),56.1,32.2,yes
+South Africa,3,ALL,,J.Kallis,282,R,RFM,K.Maharaj,R,LORTH,,yes,H,,AR,1,282,J.Kallis (own record),56.9,56.4,yes
+South Africa,4,BAT,,H.Gibbs,279,R,RLEG,A.Markram,R,ROFF,,yes,H,,OPEN,1,279,H.Gibbs (own record),56.2,36.6,yes
+South Africa,5,BAT,,J.Rudolph,317,L,RLEG,D.Brevis,R,RLEG,yes,,H,,BAT,2,317,J.Rudolph (own record),54.9,41.4,yes
+South Africa,6,BAT,,A.de Villiers,342,R,RM,R.Rickelton,L,RLEG,yes,yes,H,,WK,2,203,C.Barries,46.5,10.8,yes
+South Africa,7,ALL,,A.Hall,314,R,RFM,W.Mulder,R,RFM,,,H,,AR,2,314,A.Hall (own record),49.6,54.4,yes
+South Africa,8,WK,,M.Boucher,276,R,RM,Q.de Kock,L,RM,yes,,H,"keeper, back in ODIs 2025",WK,1,276,M.Boucher (own record),51.7,7.8,yes
+South Africa,9,OBW,,S.Pollock,259,R,RFM,M.Jansen,L,LF,yes,yes,H,,PACE,1,259,S.Pollock (own record),48.2,57.4,yes
+South Africa,10,ASP,,N.Boje,310,L,LORTH,S.Muthusamy,L,LORTH,,,H,,AR,2,310,N.Boje (own record),48.5,48.2,
+South Africa,11,OBW,,M.Ntini,353,R,RF,K.Rabada,L,RF,yes,,H,,PACE,1,353,M.Ntini (own record),35.8,56.2,yes
+South Africa,12,BAT,,L.Bosman,341,R,RM,K.Verreynne,R,RM,,,H,keeper,WK,2,92,S.Corley,39.2,2.6,
+South Africa,13,BAT,,A.Prince,263,L,LORTH,D.Bedingham,R,LORTH,yes,,H,,BAT,2,263,A.Prince (own record),49.8,11.0,
+South Africa,14,ALL,,J.Kemp,291,R,RFM,C.Bosch,R,RFM,,,H,,AR,2,291,J.Kemp (own record),45.1,49.6,
+South Africa,15,BWL,,R.Telemachus,320,R,RFM,K.Maphaka,L,LF,yes,yes,H,verified,PACE,2,320,R.Telemachus (own record),45.5,48.4,
+South Africa,16,BAT,,H.Amla,284,R,RM,T.de Zorzi,L,RLEG,yes,yes,H,,BAT,2,284,H.Amla (own record),42.9,3.2,
+South Africa,17,BWL,,J.van der Wath,329,R,RF,S.Harmer,R,ROFF,,yes,H,,SPIN,2,635,G.Scott,40.8,42.8,
+South Africa,18,OBW,,C.Langeveldt,358,R,RFM,L.Ngidi,R,RF,,yes,H,,PACE,2,358,C.Langeveldt (own record),34.9,52.2,yes
+South Africa,19,BWL,,A.Nel,318,R,RFM,N.Burger,L,LF,yes,yes,H,,PACE,2,318,A.Nel (own record),35.1,49.8,
+South Africa,20,BWL,,D.Steyn,327,R,RF,G.Coetzee,R,RF,,,H,,PACE,2,327,D.Steyn (own record),34.0,47.0,
+Sri Lanka,1,OBT,,S.Joyusupra,239,L,LORTH,P.Nissanka,R,LORTH,yes,,H,,OPEN,1,239,S.Joyusupra (own record),53.3,48.0,yes
+Sri Lanka,2,OBT,C,M.Athrapatta,237,R,RLEG,D.de Silva,R,ROFF,,yes,H,captain slot (Test captain),OPEN,2,237,M.Athrapatta (own record),53.7,17.4,yes
+Sri Lanka,3,BAT,,M.Jayawanderer,243,R,RM,Kamindu Mendis,L,ROFF,yes,yes,H,bowls with both arms,BAT,1,243,M.Jayawanderer (own record),52.9,34.2,yes
+Sri Lanka,4,BAT,,R.Arnott,249,L,ROFF,C.Asalanka,L,ROFF,,,H,ODI captain,BAT,2,249,R.Arnott (own record),50.6,37.6,yes
+Sri Lanka,5,BAT,,T.Sarraweeda,244,R,ROFF,N.Madushka,R,ROFF,,,M,,OPEN,2,244,T.Sarraweeda (own record),49.7,44.8,yes
+Sri Lanka,6,OBT,,A.Gonawarria,254,L,LM,O.Fernando,R,RM,yes,yes,M,,BAT,2,254,A.Gonawarria (own record),48.1,6.0,
+Sri Lanka,7,BAT,,T.Dolston,235,R,ROFF,D.Chandimal,R,ROFF,,,H,,BAT,2,235,T.Dolston (own record),44.8,37.2,
+Sri Lanka,8,WKB,,K.Sangaporra,250,L,ROFF,Kusal Mendis,R,ROFF,yes,,H,keeper,WK,1,250,K.Sangaporra (own record),51.0,13.6,yes
+Sri Lanka,9,OBW,,C.Vest,236,L,LFM,M.Pathirana,R,RF,yes,yes,H,,PACE,1,236,C.Vest (own record),44.5,54.8,yes
+Sri Lanka,10,SBW,,M.Murgalidaron,246,R,ROFF,M.Theekshana,R,ROFF,,,H,,SPIN,1,246,M.Murgalidaron (own record),39.2,52.6,yes
+Sri Lanka,11,OBW,,L.Malango,245,R,RFM,D.Madushanka,R,LFM,,yes,M,,PACE,2,245,L.Malango (own record),32.0,53.2,yes
+Sri Lanka,12,ASP,,U.Chimena,247,R,RLEG,W.Hasaranga,R,RLEG,,,H,,AR,1,247,U.Chimena (own record),46.5,46.6,yes
+Sri Lanka,13,OBT,,S.Jaianthi,240,R,ROFF,K.Mishara,L,RM,yes,yes,H,verified,WK,2,738,T.Frost,40.6,1.8,
+Sri Lanka,14,BAT,,T.Kandyba,238,L,RLEG,J.Liyanage,R,RM,yes,yes,H,,BAT,2,238,T.Kandyba (own record),43.1,38.4,
+Sri Lanka,15,BWL,,F.Marahofra,252,R,RFM,V.Fernando,L,LFM,yes,yes,H,Vishwa,PACE,2,252,F.Marahofra (own record),40.3,45.4,
+Sri Lanka,16,ASP,,K.Lucaricha,251,R,RLEG,D.Wellalage,L,LORTH,yes,yes,H,,AR,2,251,K.Lucaricha (own record),40.1,44.6,
+Sri Lanka,17,WK,,P.Jarawardon,253,R,RM,Kusal Perera,L,LM,yes,yes,H,,WK,2,253,P.Jarawardon (own record),36.7,2.0,
+Sri Lanka,18,OBW,,N.Zinzay,242,L,LFM,A.Fernando,R,RFM,yes,yes,H,Asitha,PACE,2,242,N.Zinzay (own record),37.1,48.2,yes
+Sri Lanka,19,SBW,,R.Heathra,248,L,LORTH,P.Jayasuriya,L,LORTH,,,H,,SPIN,2,248,R.Heathra (own record),37.0,47.2,
+Sri Lanka,20,BWL,,D.Ferarri,241,R,RFM,N.Thushara,R,RFM,,,M,,PACE,2,241,D.Ferarri (own record),34.6,47.8,
+USA,1,OWK,,M.Jackson,131,L,LM,A.Gous,R,LM,yes,,M,keeper,WK,3,131,M.Jackson (own record),37.8,1.6,yes
+USA,2,OBT,,R.Alberts,146,L,ROFF,S.Mukkamala,R,ROFF,yes,,H,verified,BAT,3,146,R.Alberts (own record),38.3,9.6,yes
+USA,3,BAT,,L.Ramen,139,R,RM,S.Jahangir,R,ROFF,,yes,H,"right-hand bat, keeper",OPEN,3,139,L.Ramen (own record),40.6,36.6,yes
+USA,4,BAT,,S.Massif,147,R,ROFF,M.Kumar,R,RM,,yes,M,Milind Kumar,BAT,3,147,S.Massif (own record),39.8,38.0,yes
+USA,5,BAT,C,R.Stark,133,R,ROFF,M.Patel,R,ROFF,,,H,captain slot (captain),BAT,3,133,R.Stark (own record),40.4,36.0,yes
+USA,6,ASP,,C.Landreth,136,L,ROFF,S.Jayasuriya,L,ROFF,,,M,Shehan Jayasuriya,AR,3,136,C.Landreth (own record),42.8,38.2,yes
+USA,7,BWL,,D.Black,134,R,RFM,M.Mohsin,R,RM,,yes,L,Mohammad Mohsin,PACE,3,134,D.Black (own record),34.8,33.4,
+USA,8,ALL,,Aziz Ali,143,R,RFM,S.Krishnamurthi,R,RLEG,,yes,L,Sanjay Krishnamurthi; 15 chars,AR,3,143,Aziz Ali (own record),37.7,36.8,
+USA,9,OBW,,T.Roberts,141,R,RM,A.Khan,R,RF,,yes,M,Ali Khan,PACE,1,141,T.Roberts (own record),37.1,41.8,yes
+USA,10,BWL,,Nazhir Islam,137,R,RFM,S.van Schalkwyk,R,RFM,,,L,15 chars,PACE,3,137,Nazhir Islam (own record),33.2,36.2,yes
+USA,11,OBW,,H.Jackson,129,R,RFM,S.Netravalkar,R,LFM,,yes,H,,PACE,1,129,H.Jackson (own record),32.9,37.6,yes
+USA,12,BAT,,J.Dane,132,L,ROFF,X.Marshall,R,ROFF,yes,,M,retired; fills unknown slot,BAT,3,132,J.Dane (own record),36.2,22.4,
+USA,13,SBW,,Rahmin Zia,144,R,ROFF,T.Patel,R,RLEG,,yes,M,retired; fills unknown slot,SPIN,3,144,Rahmin Zia (own record),34.2,34.4,
+USA,14,SBW,,Z.Aijam,145,R,LORTH,H.Singh,L,LORTH,yes,,M,Harmeet Singh,SPIN,3,145,Z.Aijam (own record),37.2,36.0,yes
+USA,15,SBW,,N.Jerome,130,R,RLEG,N.Kenjige,R,LORTH,,yes,M,bat hand unsure,SPIN,3,130,N.Jerome (own record),34.6,34.8,yes
+USA,16,BAT,,J.Lang,135,R,RLEG,S.Taylor,L,ROFF,yes,yes,M,retired; fills unknown slot,BAT,3,135,J.Lang (own record),31.9,8.6,
+USA,17,BWL,,I.Azesham,128,R,RFM,R.Theron,R,RF,,yes,M,retired; fills unknown slot,PACE,3,128,I.Azesham (own record),29.5,33.8,
+USA,18,BWL,,T.Peters,138,R,RFM,S.Ranjane,R,RM,,yes,H,verified,PACE,3,138,T.Peters (own record),26.7,26.4,
+USA,19,BAT,,S.Connor,140,R,ROFF,J.Singh,R,RM,,yes,L,Jessy Singh,BAT,3,140,S.Connor (own record),28.1,9.2,
+USA,20,BWL,,P.Hunter,142,R,RM,E.Hutchinson,R,LFM,,yes,L,retired; fills unknown slot,PACE,3,142,P.Hunter (own record),26.2,20.8,
+West Indies,1,OBT,,W.Hendricks,196,L,RM,E.Lewis,L,ROFF,,yes,H,,OPEN,2,196,W.Hendricks (own record),51.3,42.0,
+West Indies,2,OBT,,C.Gaist,226,L,ROFF,S.Hetmyer,L,RLEG,,yes,H,,BAT,2,226,C.Gaist (own record),53.2,40.6,yes
+West Indies,3,BAT,,B.Lawrence,178,L,RLEG,B.King,R,RM,yes,yes,H,,OPEN,2,178,B.Lawrence (own record),57.5,16.0,yes
+West Indies,4,BAT,C,S.Chowdapull,220,L,LORTH,R.Chase,R,ROFF,yes,yes,H,captain slot; Roston Chase Test captain,AR,2,982,A.Symonds,52.0,45.0,yes
+West Indies,5,BAT,,R.Sarweth,212,R,RLEG,K.Carty,R,RLEG,,,H,,BAT,2,212,R.Sarweth (own record),52.2,39.4,yes
+West Indies,6,BAT,,M.Sampson,191,R,ROFF,J.Campbell,L,ROFF,yes,,H,,BAT,2,191,M.Sampson (own record),51.9,38.0,yes
+West Indies,7,ALL,,D.Brasco,224,R,RM,J.Holder,R,RFM,,yes,H,,AR,1,224,D.Brasco (own record),40.9,40.2,yes
+West Indies,8,WK,,C.Bath,211,R,ROFF,T.Imlach,R,ROFF,,,M,keeper,WK,2,211,C.Bath (own record),38.6,8.4,
+West Indies,9,OBW,,I.Bradley,184,L,LFM,J.Seales,R,RF,yes,yes,H,,PACE,2,184,I.Bradley (own record),38.6,49.6,yes
+West Indies,10,BWL,,M.Davids,223,R,RFM,Shamar Joseph,R,RF,,yes,H,,PACE,1,223,M.Davids (own record),35.8,54.4,yes
+West Indies,11,OBW,,C.Colbert,213,R,RFM,G.Motie,L,LORTH,yes,yes,H,,SPIN,2,266,J.Botha,41.7,46.2,yes
+West Indies,12,BAT,,R.Paterson,210,R,ROFF,J.Charles,R,RLEG,,yes,H,keeper,WK,2,396,Yesir Hemad,41.3,29.4,
+West Indies,13,WK,,C.Barries,203,R,RLEG,S.Hope,R,LORTH,,yes,H,moved from captain slot,WK,1,203,C.Barries (own record),46.5,10.8,yes
+West Indies,14,BAT,,D.Paigen,202,R,ROFF,S.Rutherford,L,RM,yes,yes,H,,BAT,2,202,D.Paigen (own record),40.5,13.2,
+West Indies,15,BAT,,S.Johnson,229,R,ROFF,R.Powell,R,RM,,yes,H,,BAT,2,229,S.Johnson (own record),37.9,35.2,
+West Indies,16,OBW,,N.McLangley,179,L,RF,A.Phillip,R,RFM,yes,yes,M,,PACE,2,179,N.McLangley (own record),38.0,48.0,
+West Indies,17,BWL,,P.Connors,183,R,LFM,Alzarri Joseph,R,RF,,yes,H,,PACE,1,183,P.Connors (own record),36.5,50.2,yes
+West Indies,18,BWL,,R.Koenigen,208,R,RFM,K.Roach,R,RFM,,,H,,PACE,2,208,R.Koenigen (own record),32.0,45.8,
+West Indies,19,OBW,,F.Edmonds,194,R,RF,R.Shepherd,R,RFM,,yes,H,,PACE,2,194,F.Edmonds (own record),30.5,44.8,
+West Indies,20,OBW,,T.Borens,234,R,RF,M.Forde,R,RFM,,yes,M,,PACE,2,234,T.Borens (own record),26.5,44.8,
+Zimbabwe,1,OBT,,D.Eberts,161,R,RM,C.Ervine,L,ROFF,yes,yes,H,real captain; captain mark looked like it was on the keeper slot,BAT,3,161,D.Eberts (own record),46.9,9.6,yes
+Zimbabwe,2,OBT,,D.Mariner,165,R,ROFF,B.Bennett,R,ROFF,,,H,,OPEN,3,165,D.Mariner (own record),48.5,43.8,yes
+Zimbabwe,3,BAT,,M.Varten,172,R,ROFF,B.Curran,L,ROFF,yes,,H,,OPEN,3,172,M.Varten (own record),50.8,36.2,yes
+Zimbabwe,4,BAT,,H.Masacket,175,R,RLEG,S.Williams,L,LORTH,yes,yes,H,,BAT,3,175,H.Masacket (own record),46.8,30.2,yes
+Zimbabwe,5,BAT,,B.Teacher,151,R,ROFF,N.Welch,R,ROFF,,,M,,OPEN,3,151,B.Teacher (own record),44.7,35.0,
+Zimbabwe,6,ALL,,E.Chumpara,167,R,RM,Sikandar Raza,R,ROFF,,yes,H,T20 captain,AR,1,167,E.Chumpara (own record),42.2,36.6,yes
+Zimbabwe,7,OBW,,H.Struck,173,R,RFM,B.Muzarabani,R,RF,,yes,H,,PACE,1,173,H.Struck (own record),45.6,55.8,yes
+Zimbabwe,8,WK,C,T.Taito,152,R,ROFF,C.Madande,R,ROFF,,,M,captain slot (made captain so the slot label fits),WK,3,152,T.Taito (own record),47.6,33.6,yes
+Zimbabwe,9,ALL,,A.Bligton,156,L,RFM,R.Burl,L,RLEG,,yes,H,,AR,3,156,A.Bligton (own record),46.4,52.0,yes
+Zimbabwe,10,SBW,,B.Mertels,149,R,RLEG,W.Masakadza,L,LORTH,yes,yes,H,,SPIN,3,149,B.Mertels (own record),39.8,38.6,yes
+Zimbabwe,11,OBW,,C.Mpembi,155,R,RM,R.Ngarava,L,LFM,yes,yes,H,captain slot; Ngarava Test/ODI captain from Jul 2026; slot was keeper,PACE,3,155,C.Mpembi (own record),25.7,47.0,yes
+Zimbabwe,12,OBT,,T.Gipper,157,R,ROFF,D.Myers,R,RM,,yes,M,,BAT,3,157,T.Gipper (own record),47.0,35.6,yes
+Zimbabwe,13,OBT,,S.Masterson,159,R,ROFF,J.Gumbie,R,ROFF,,,M,keeper,OPEN,3,159,S.Masterson (own record),42.1,34.0,
+Zimbabwe,14,OBT,,B.Roberts,150,L,ROFF,T.Kamunhukamwe,R,ROFF,yes,,M,,OPEN,3,150,B.Roberts (own record),42.2,34.6,
+Zimbabwe,15,BAT,,S.Willens,158,L,LORTH,W.Madhevere,R,ROFF,yes,yes,M,,BAT,3,158,S.Willens (own record),41.4,33.6,
+Zimbabwe,16,BWL,,M.Nkembi,166,R,RFM,B.Evans,R,RFM,,,M,,PACE,3,166,M.Nkembi (own record),38.0,40.6,
+Zimbabwe,17,BWL,,T.Paimenger,153,R,RFM,V.Nyauchi,R,RFM,,,M,,PACE,3,153,T.Paimenger (own record),39.2,42.8,
+Zimbabwe,18,SBW,,P.Utreth,168,R,ROFF,V.Masekesa,R,RLEG,,yes,M,,SPIN,3,168,P.Utreth (own record),37.5,35.8,
+Zimbabwe,19,BWL,,D.Hound,163,R,RFM,T.Gwandu,R,RFM,,,L,,PACE,3,163,D.Hound (own record),35.1,45.0,
+Zimbabwe,20,BWL,,T.Murphy,154,R,RFM,T.Chatara,R,RFM,,,H,,PACE,3,154,T.Murphy (own record),34.7,39.8,
