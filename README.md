@@ -13,13 +13,11 @@ Replaces all **18 national squads (360 players)** with **2026 international squa
 
 ## 📸 Screenshots
 
-| India | Australia |
-| :---: | :---: |
-| ![India 2026 Squad](assets/india.png) | ![Australia 2026 Squad](assets/australia.png) |
+![India 2026 Squad](assets/india.png)
 
-| South Africa |
-| :---: |
-| ![South Africa 2026 Squad](assets/south-africa.png) |
+| Australia | South Africa |
+| :---: | :---: |
+| ![Australia 2026 Squad](assets/australia.png) | ![South Africa 2026 Squad](assets/south-africa.png) |
 
 ---
 
